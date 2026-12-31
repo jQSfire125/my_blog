@@ -33,7 +33,9 @@ Suppose the AI is having trouble with a particular case. I change a couple of se
 
 What happened to all the other cases it was already getting right?
 
-That is where [Braintrust] comes in. Every time we need to update a prompt, we now run a set of evaluations, or evals, to see how the new version does.
+That is where [Braintrust] comes in. Every time we need to update a prompt, we now run a set of evaluations to see how the new version does.
+
+#### Six years ago, I was taking the tests. Now I am giving them to the AI. And the funny thing is, we are both getting better. ;)
 
 [September]: https://jqsfire125.github.io/my_blog/update/2026/09/06/ai-and-more-ai.html
 [Braintrust]: https://www.braintrust.dev/
